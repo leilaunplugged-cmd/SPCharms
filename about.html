@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Sugar Pop Charms</title>
+  <meta name="description" content="Handmade kawaii charms, bracelets, and accessories.">
+  <link rel="icon" href="/assets/logo.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-pastel text-plum">
+<header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-candy/40">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-3">
+      <img src="/assets/logo.svg" alt="Sugar Pop Charms logo" class="h-10 w-auto rounded-lg">
+    </a>
+    <nav class="hidden md:flex items-center gap-6">
+      <a class="nav-link" href="/">Home</a>
+      <a class="nav-link" href="/products.html">Shop</a>
+      <a class="nav-link" href="/about.html">About</a>
+      <a class="btn btn-pill" href="/contact.html">Contact</a>
+    </nav>
+    <button class="md:hidden btn btn-ghost" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden border-t bg-white">
+    <a class="block px-4 py-3 border-b" href="/">Home</a>
+    <a class="block px-4 py-3 border-b" href="/products.html">Shop</a>
+    <a class="block px-4 py-3 border-b" href="/about.html">About</a>
+    <a class="block px-4 py-3" href="/contact.html">Contact</a>
+  </div>
+</header>
+
+<section class="max-w-3xl mx-auto px-4 py-16">
+  <h1 class="font-baloo text-4xl">About</h1>
+  <p class="mt-4 text-plum/80 leading-relaxed">Sugar Pop Charms is a tiny studio crafting candy-core accessories that spark joy. Every piece is designed and assembled by hand with high-quality findings and hypoallergenic options.</p>
+  <div class="grid md:grid-cols-2 gap-6 mt-8">
+    <div class="p-6 card">
+      <h3 class="card-title">Materials</h3>
+      <p class="card-text">Resin, acrylic, glass seed beads, stainless steel, gold-plated charms.</p>
+    </div>
+    <div class="p-6 card">
+      <h3 class="card-title">Care</h3>
+      <p class="card-text">Avoid water, lotions, and perfumes for longest sparkle. Store in a pouch.</p>
+    </div>
+  </div>
+</section>
+<footer class="mt-20 bg-white/70 border-t border-candy/40">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8">
+    <div>
+      <img src="/assets/logo.svg" class="h-12 mb-3 rounded-lg" alt="Sugar Pop Charms logo">
+      <p class="text-sm text-plum/80">© <span id="year"></span> Sugar Pop Charms</p>
+      <p class="text-xs text-plum/60">Handmade with love.</p>
+    </div>
+    <div>
+      <h3 class="font-baloo text-lg mb-2">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="/products.html" class="link">Shop</a></li>
+        <li><a href="/about.html" class="link">About</a></li>
+        <li><a href="/contact.html" class="link">Contact</a></li>
+        <li><a href="#" class="link">Policies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-baloo text-lg mb-2">Join the Sweet List</h3>
+      <form id="newsletter" class="flex gap-2" name="newsletter" method="POST" data-netlify="true">
+        <input type="email" name="email" required placeholder="you@example.com" class="input flex-1" aria-label="Email address">
+        <button class="btn btn-pill" type="submit">Subscribe</button>
+      </form>
+      <p class="text-xs text-plum/60 mt-2">New drops, restocks & coupons. Unsubscribe anytime.</p>
+      <div class="mt-4 text-sm">
+        <span class="mr-2">Follow:</span>
+        <a class="link" href="https://instagram.com/Sugar_Pop_Charms" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="/script.js"></script>
+</body>
+</html>
